@@ -1,0 +1,1 @@
+{"findings":[{"rule":"missing-test","severity":"Important","file":"src/util/format.js","line":5,"rationale":"alias not covered","confidence":0.4}]}

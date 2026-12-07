@@ -1,0 +1,17 @@
+# one JSON object per line, appended by the reviewer agent and by humans when they dismiss
+{"pr":101,"date":"2026-07-02","rule":"missing-test","severity":"Important","file":"src/export.js","status":"fixed","deterministic":false}
+{"pr":102,"date":"2026-07-04","rule":"naming","severity":"Nit","file":"src/util.js","status":"dismissed","deterministic":false}
+{"pr":103,"date":"2026-07-06","rule":"unhandled-error","severity":"Important","file":"src/api/orders.js","status":"fixed","deterministic":true}
+{"pr":104,"date":"2026-07-09","rule":"naming","severity":"Nit","file":"src/api/orders.js","status":"dismissed","deterministic":false}
+{"pr":105,"date":"2026-07-12","rule":"unhandled-error","severity":"Important","file":"src/api/customers.js","status":"fixed","deterministic":true}
+{"pr":106,"date":"2026-07-15","rule":"naming","severity":"Nit","file":"src/ui/Button.jsx","status":"dismissed","deterministic":false}
+{"pr":107,"date":"2026-07-18","rule":"unhandled-error","severity":"Important","file":"src/api/export.js","status":"fixed","deterministic":true}
+{"pr":108,"date":"2026-07-21","rule":"missing-test","severity":"Important","file":"src/api/export.js","status":"fixed","deterministic":false}
+{"pr":109,"date":"2026-07-25","rule":"unhandled-error","severity":"Important","file":"src/jobs/cleanup.js","status":"fixed","deterministic":true}
+{"pr":110,"date":"2026-07-28","rule":"secret-in-code","severity":"Important","file":"src/config.js","status":"fixed","deterministic":true}
+{"pr":111,"date":"2026-08-01","rule":"unhandled-error","severity":"Important","file":"src/api/refunds.js","status":"fixed","deterministic":true}
+{"pr":112,"date":"2026-08-04","rule":"missing-test","severity":"Important","file":"src/api/refunds.js","status":"accepted","deterministic":false}
+{"pr":113,"date":"2026-08-08","rule":"naming","severity":"Nit","file":"src/ui/Table.jsx","status":"accepted","deterministic":false}
+{"pr":114,"date":"2026-08-12","rule":"sql-injection","severity":"Important","file":"src/db/search.js","status":"fixed","deterministic":false}
+{"pr":115,"date":"2026-08-18","rule":"dead-code","severity":"Nit","file":"src/util.js","status":"fixed","deterministic":true}
+{"pr":116,"date":"2026-08-22","rule":"unhandled-error","severity":"Important","file":"src/api/export.js","status":"fixed","deterministic":true}

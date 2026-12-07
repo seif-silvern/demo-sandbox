@@ -1,0 +1,116 @@
+{
+  "_owner": "@platform-team",
+  "_doc": "Project settings shared through git. Hooks are deterministic checks: they have no judgement, which is why they may run unattended. Rules that must never be bypassed belong in managed settings, not here.",
+  "respondToBashCommands": false,
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/check-spec.mjs *)",
+      "Bash(node scripts/findings.mjs *)",
+      "Bash(node scripts/calibration.mjs *)",
+      "Bash(node scripts/config-inventory.mjs --check)",
+      "Bash(node scripts/review-evals.mjs score)",
+      "Bash(node scripts/metrics.mjs)",
+      "Bash(npm test)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(touch .sdlc/state/FIX_MODE)",
+      "Bash(rm -f .sdlc/state/FIX_MODE)",
+      "Bash(mkdir -p .sdlc/state)",
+      "Bash(mkdir -p .sdlc/state/spec-critic)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)",
+      "Bash(git push --force*)",
+      "Bash(rm -rf *)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/session-start.mjs"
+            ]
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/loop-budget.mjs"
+            ]
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/protect-paths.mjs"
+            ]
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/production-gate.mjs"
+            ]
+          },
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/pre-commit-checklist.mjs"
+            ]
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/doc-lint.mjs"
+            ]
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/stop-done.mjs"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

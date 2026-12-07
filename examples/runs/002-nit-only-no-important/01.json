@@ -1,0 +1,1 @@
+{"findings":[{"rule":"duplication","severity":"Nit","file":"src/util/format.js","line":5,"rationale":"alias of formatMoney","confidence":0.6}]}

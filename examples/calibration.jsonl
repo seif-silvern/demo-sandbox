@@ -1,0 +1,111 @@
+# one line per reviewed PR: what Claude raised, what humans dismissed, what humans found that Claude missed
+{"pr": 200, "date": "2026-06-01", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 201, "date": "2026-06-02", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 202, "date": "2026-06-03", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 203, "date": "2026-06-04", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 204, "date": "2026-06-05", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 205, "date": "2026-06-06", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 206, "date": "2026-06-07", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 207, "date": "2026-06-08", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 208, "date": "2026-06-09", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 209, "date": "2026-06-10", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 210, "date": "2026-06-11", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 211, "date": "2026-06-12", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 212, "date": "2026-06-13", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 213, "date": "2026-06-14", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 214, "date": "2026-06-15", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 215, "date": "2026-06-16", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 216, "date": "2026-06-17", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 217, "date": "2026-06-18", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 218, "date": "2026-06-19", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 219, "date": "2026-06-20", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 220, "date": "2026-06-21", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 221, "date": "2026-06-22", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 222, "date": "2026-06-23", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 223, "date": "2026-06-24", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 224, "date": "2026-06-25", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 225, "date": "2026-06-26", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 226, "date": "2026-06-27", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 227, "date": "2026-06-28", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 228, "date": "2026-06-29", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 229, "date": "2026-06-30", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 230, "date": "2026-07-01", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 231, "date": "2026-07-02", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 232, "date": "2026-07-03", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 233, "date": "2026-07-04", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 234, "date": "2026-07-05", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 235, "date": "2026-07-06", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 236, "date": "2026-07-07", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 237, "date": "2026-07-08", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 238, "date": "2026-07-09", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 239, "date": "2026-07-10", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 240, "date": "2026-07-11", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 241, "date": "2026-07-12", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 242, "date": "2026-07-13", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 243, "date": "2026-07-14", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 244, "date": "2026-07-15", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 245, "date": "2026-07-16", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 246, "date": "2026-07-17", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 247, "date": "2026-07-18", "path_class": "low-risk", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 248, "date": "2026-07-19", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 249, "date": "2026-07-20", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 250, "date": "2026-07-21", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 251, "date": "2026-07-22", "path_class": "low-risk", "claude": ["f0"], "dismissed": ["f0"], "missed": []}
+{"pr": 252, "date": "2026-07-23", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 253, "date": "2026-07-24", "path_class": "low-risk", "claude": [], "dismissed": [], "missed": []}
+{"pr": 254, "date": "2026-07-25", "path_class": "low-risk", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 255, "date": "2026-06-01", "path_class": "standard", "claude": ["f0", "f1"], "dismissed": [], "missed": ["h1"]}
+{"pr": 256, "date": "2026-06-03", "path_class": "standard", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 257, "date": "2026-06-05", "path_class": "standard", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 258, "date": "2026-06-07", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": ["f1"], "missed": []}
+{"pr": 259, "date": "2026-06-09", "path_class": "standard", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 260, "date": "2026-06-11", "path_class": "standard", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 261, "date": "2026-06-13", "path_class": "standard", "claude": ["f0", "f1"], "dismissed": ["f0"], "missed": []}
+{"pr": 262, "date": "2026-06-15", "path_class": "standard", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 263, "date": "2026-06-17", "path_class": "standard", "claude": ["f0"], "dismissed": ["f0"], "missed": []}
+{"pr": 264, "date": "2026-06-19", "path_class": "standard", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 265, "date": "2026-06-21", "path_class": "standard", "claude": ["f0", "f1"], "dismissed": ["f1"], "missed": ["h1"]}
+{"pr": 266, "date": "2026-06-23", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": ["f0"], "missed": []}
+{"pr": 267, "date": "2026-06-25", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": [], "missed": []}
+{"pr": 268, "date": "2026-06-27", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": ["f2"], "missed": []}
+{"pr": 269, "date": "2026-06-29", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": ["f1"], "missed": []}
+{"pr": 270, "date": "2026-07-01", "path_class": "standard", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 271, "date": "2026-07-03", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": ["f0"], "missed": []}
+{"pr": 272, "date": "2026-07-05", "path_class": "standard", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 273, "date": "2026-07-07", "path_class": "standard", "claude": ["f0"], "dismissed": ["f0"], "missed": []}
+{"pr": 274, "date": "2026-07-09", "path_class": "standard", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 275, "date": "2026-07-11", "path_class": "standard", "claude": ["f0"], "dismissed": [], "missed": ["h1"]}
+{"pr": 276, "date": "2026-07-13", "path_class": "standard", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 277, "date": "2026-07-15", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": [], "missed": []}
+{"pr": 278, "date": "2026-07-17", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": ["f1"], "missed": []}
+{"pr": 279, "date": "2026-07-19", "path_class": "standard", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 280, "date": "2026-07-21", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": [], "missed": ["h1"]}
+{"pr": 281, "date": "2026-07-23", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": [], "missed": []}
+{"pr": 282, "date": "2026-07-25", "path_class": "standard", "claude": ["f0"], "dismissed": ["f0"], "missed": []}
+{"pr": 283, "date": "2026-07-27", "path_class": "standard", "claude": ["f0", "f1", "f2"], "dismissed": [], "missed": []}
+{"pr": 284, "date": "2026-07-29", "path_class": "standard", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 285, "date": "2026-06-01", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 286, "date": "2026-06-04", "path_class": "critical", "claude": ["f0"], "dismissed": ["f0"], "missed": []}
+{"pr": 287, "date": "2026-06-07", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 288, "date": "2026-06-10", "path_class": "critical", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 289, "date": "2026-06-13", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 290, "date": "2026-06-16", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 291, "date": "2026-06-19", "path_class": "critical", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 292, "date": "2026-06-22", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 293, "date": "2026-06-25", "path_class": "critical", "claude": ["f0", "f1"], "dismissed": ["f0"], "missed": []}
+{"pr": 294, "date": "2026-06-28", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 295, "date": "2026-07-01", "path_class": "critical", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 296, "date": "2026-07-04", "path_class": "critical", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 297, "date": "2026-07-07", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 298, "date": "2026-07-10", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 299, "date": "2026-07-13", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 300, "date": "2026-07-16", "path_class": "critical", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 301, "date": "2026-07-19", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 302, "date": "2026-07-22", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 303, "date": "2026-07-25", "path_class": "critical", "claude": ["f0", "f1"], "dismissed": ["f0"], "missed": []}
+{"pr": 304, "date": "2026-07-28", "path_class": "critical", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 305, "date": "2026-07-31", "path_class": "critical", "claude": ["f0", "f1"], "dismissed": ["f0"], "missed": []}
+{"pr": 306, "date": "2026-08-03", "path_class": "critical", "claude": ["f0", "f1"], "dismissed": [], "missed": []}
+{"pr": 307, "date": "2026-08-06", "path_class": "critical", "claude": ["f0"], "dismissed": [], "missed": []}
+{"pr": 308, "date": "2026-08-09", "path_class": "critical", "claude": ["f0"], "dismissed": ["f0"], "missed": []}
+{"pr": 309, "date": "2026-08-12", "path_class": "critical", "claude": ["f0"], "dismissed": ["f0"], "missed": []}

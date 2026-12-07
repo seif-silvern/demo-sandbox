@@ -1,0 +1,1 @@
+{"findings":[{"rule":"sql-injection","severity":"Important","file":"src/db/search.js","line":6,"rationale":"string-built query","confidence":0.95}]}

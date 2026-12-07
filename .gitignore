@@ -1,0 +1,5 @@
+node_modules/
+.sdlc/state/*
+!.sdlc/state/README.md
+demo-sandbox/
+metrics/

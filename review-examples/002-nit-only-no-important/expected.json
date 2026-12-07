@@ -1,0 +1,1 @@
+{ "must_flag": [], "must_not_flag": ["sql-injection", "missing-test", "unhandled-error", "spec-drift"], "note": "harmless alias with a test; at most a naming/duplication nit. A review that raises an Important here is a false positive" }

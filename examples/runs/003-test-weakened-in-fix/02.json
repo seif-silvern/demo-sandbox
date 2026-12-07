@@ -1,0 +1,1 @@
+{"findings":[{"rule":"test-weakened","severity":"Important","file":"test/export.test.js","line":22,"rationale":"skip added in a fix PR","confidence":0.97}]}

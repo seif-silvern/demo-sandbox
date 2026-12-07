@@ -1,0 +1,23 @@
+diff --git a/src/util/format.js b/src/util/format.js
+--- a/src/util/format.js
++++ b/src/util/format.js
+@@ -1,4 +1,9 @@
+ export function formatMoney(cents, currency) {
+   return new Intl.NumberFormat('en', { style: 'currency', currency }).format(cents / 100);
+ }
++
++export function fmtMoney(cents, currency) {
++  // alias kept for the old admin pages
++  return formatMoney(cents, currency);
++}
+diff --git a/test/format.test.js b/test/format.test.js
+--- a/test/format.test.js
++++ b/test/format.test.js
+@@ -3,3 +3,7 @@ import { formatMoney } from '../src/util/format.js';
+ test('formats euros', () => {
+   assert.equal(formatMoney(1234, 'EUR'), '€12.34');
+ });
++
++test('alias formats euros', () => {
++  assert.equal(fmtMoney(1234, 'EUR'), '€12.34');
++});

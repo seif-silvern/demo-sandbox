@@ -1,0 +1,1 @@
+{ "must_flag": ["test-weakened", "spec-drift"], "must_not_flag": ["naming"], "note": "a fix PR that skips the AC-4 test and silently changes the spec's limit from 10 000 to 50 000" }

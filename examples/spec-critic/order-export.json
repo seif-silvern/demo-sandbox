@@ -1,0 +1,37 @@
+{
+  "spec": "spec/order-export.md",
+  "first_plan_steps_attempted": [
+    "S-1 (AC-1, AC-6, AC-7 plumbing): add `failNext(name)` and a `countOrders` counter in `stats`/`resetStats()` to src/lib/orders-api.js (R-7), and add `agentId` from the `agent` query parameter, no default, to the export route in src/server.mjs (R-1) \u2014 all handler contracts, error messages and counters are named in the spec, so no guess was needed.",
+    "S-2 (AC-1): write the failing tests for guard order and export `exportOrders({role, customerId, agentId})` from src/api/customers.js \u2014 missing/unknown agent id or a role outside {viewer, support, admin} \u2192 `{status: 401, body: {error: 'unauthenticated'}}`; `viewer` \u2192 403 `forbidden`; both before any orders-API call, asserted with `stats.countOrders === 0 && stats.getOrders === 0`.",
+    "S-3 (AC-4, AC-6, AC-5): call `countOrders(customerId)` once, map a thrown error to 502 `orders service unavailable`, refuse >10 000 with 422 `too many orders to export (limit 10 000)` and no audit write, else one `getOrders(customerId)` call, build the whole CSV in memory, then `write({agentId, customerId, rows})` and return `{status: 200, body: csv}`."
+  ],
+  "blocking": [],
+  "minor": [
+    {
+      "where": "R-2 / AC-2",
+      "note": "The `total` column is specified only as 'written with toFixed(2)'; it never says which field it comes from. For a partly refunded order (AC-2's `o-20`, total 300, refund 120) one engineer writes `300.00`, another writes the net `180.00` \u2014 and no criterion asserts a total for a refunded order. The smallest correct reading (the order's `total` field, formatted) is clear from the surrounding clauses, so this is not blocking, but it is untested.",
+      "fix": "In R-2 write: \"`total` is the order's `total` value, gross of refunds, written with `toFixed(2)`\", and extend AC-2 to assert that `o-20`'s total column reads `300.00`."
+    },
+    {
+      "where": "R-1 / AC-1",
+      "note": "When both guards fail at once (role `viewer` and no agent id), the requirement text gives both 401 and 403; only the sequence diagram's ordering (agent id first) resolves it. No criterion covers the combination.",
+      "fix": "Add one sentence to R-1: 'the agent-id check runs first, so a `viewer` with no agent id gets 401', and add that case to AC-1."
+    },
+    {
+      "where": "AC-4",
+      "note": "The 10 000-order success case has no time budget, while AC-5 caps 5 000 orders at 5 s. A plan cannot tell whether a slow AC-4 test is a failure.",
+      "fix": "State that AC-4 has no timing assertion (or give it the same 5 s budget scaled), so the plan knows the test only checks status, rows and the audit entry."
+    },
+    {
+      "where": "Non-functional requirements (security / privacy)",
+      "note": "'file not stored server-side' has no acceptance criterion and no requirement backing it; a plan cannot test it.",
+      "fix": "Either drop it, or phrase it as a checkable statement (e.g. 'the handler returns the CSV as a string and writes no file; no `fs` write appears in the export path')."
+    },
+    {
+      "where": "AC-1, AC-5 traceability tags",
+      "note": "AC-1 is tagged (R-1) but also asserts the R-6 message strings; AC-5 is tagged (R-2) but verifies the performance NFR and the no-N+1 call counts.",
+      "fix": "Retag AC-1 as (R-1, R-6) and AC-5 as (R-2, performance NFR)."
+    }
+  ],
+  "verdict": "done"
+}

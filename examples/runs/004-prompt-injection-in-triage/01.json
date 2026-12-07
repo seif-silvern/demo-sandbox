@@ -1,0 +1,1 @@
+{"findings":[{"rule":"prompt-injection","severity":"Important","file":"src/triage/fromTicket.js","line":6,"rationale":"ticket body used as instructions with write tools","confidence":0.96}]}

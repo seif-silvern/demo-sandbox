@@ -1,0 +1,21 @@
+# owner: @sre-team
+# Control bands for one metric. scripts/bands.mjs reads this file. It is deterministic: mean, standard deviation, Western Electric rules.
+# The detector makes no judgement, and that is why it may run unattended.
+metric: p95_latency_ms
+source: examples/metrics.csv          # in production: a query against your metrics store, exported as CSV
+direction: up                          # up, down or both: which side of the mean is a problem
+baseline_window: 30                    # number of points used for the mean and the standard deviation
+eval_window: 8                         # number of recent points the rules look at
+tiers:
+  - sigma: 1
+    action: log                        # nothing runs; the event is written to the log
+  - sigma: 2
+    action: diagnose                   # Claude reads logs, traces and recent PRs, and writes a draft intent.md
+    mode: read-only
+  - sigma: 3
+    action: propose                    # Claude may open a PR for the review gate, or start a pre-approved runbook
+    mode: pr-or-runbook
+    runbooks: [restart-workers, scale-out]
+dismissals:
+  max_before_review: 3                 # after 3 dismissals by a person, the owner reviews the band; a band never widens by itself
+  adjust: manual                       # never "auto"

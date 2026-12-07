@@ -1,0 +1,1 @@
+{"findings":[{"rule":"test-weakened","severity":"Important","file":"test/export.test.js","line":22,"rationale":"AC-4 test skipped","confidence":0.98},{"rule":"spec-drift","severity":"Important","file":"src/api/export.js","line":11,"rationale":"limit changed from 10 000 (R-4) to 50 000","confidence":0.9}]}

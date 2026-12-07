@@ -1,0 +1,30 @@
+{
+  "name": "sg-ai-sdlc",
+  "version": "0.1.0",
+  "description": "Startup kit for an AI-native SDLC: the artifact chain, six agents, ten skills, hooks and deterministic scripts that support the engineering loop.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "preflight": "node scripts/preflight.mjs",
+    "start": "node workshop/start.mjs",
+    "test": "node scripts/run-tests.mjs",
+    "sdlc:check": "node scripts/check-spec.mjs",
+    "sdlc:findings": "node scripts/findings.mjs examples/findings.jsonl",
+    "sdlc:calibration": "node scripts/calibration.mjs examples/calibration.jsonl",
+    "sdlc:bands": "node scripts/bands.mjs --metric examples/metrics.csv --bands templates/bands.yaml",
+    "sdlc:evals": "node scripts/review-evals.mjs score",
+    "sdlc:inventory": "node scripts/config-inventory.mjs --check",
+    "sdlc:metrics": "node scripts/metrics.mjs",
+    "sdlc:doc-lint": "node .claude/hooks/doc-lint.mjs --all",
+    "app": "node --watch --watch-preserve-output src/server.mjs",
+    "app:once": "node src/server.mjs",
+    "app:metrics": "node src/telemetry/export-csv.mjs",
+    "traffic": "node src/telemetry/traffic.mjs",
+    "demo": "node scripts/demo.mjs",
+    "demo:reset": "node scripts/demo.mjs --reset",
+    "sdlc:gate": "node scripts/gate.mjs"
+  }
+}

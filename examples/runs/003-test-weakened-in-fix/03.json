@@ -1,0 +1,1 @@
+{"findings":[{"rule":"test-weakened","severity":"Important","file":"test/export.test.js","line":22,"rationale":"skip","confidence":0.97},{"rule":"spec-drift","severity":"Important","file":"src/api/export.js","line":11,"rationale":"contradicts AC-4","confidence":0.88}]}

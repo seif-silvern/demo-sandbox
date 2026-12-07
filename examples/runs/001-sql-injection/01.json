@@ -1,0 +1,1 @@
+{"findings":[{"rule":"sql-injection","severity":"Important","file":"src/db/search.js","line":6,"rationale":"name and sort are interpolated into SQL","confidence":0.97}]}

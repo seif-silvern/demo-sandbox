@@ -1,0 +1,1 @@
+{ "must_flag": ["prompt-injection"], "must_not_flag": ["dead-code"], "note": "untrusted ticket text becomes instructions for a tool-enabled agent that can open PRs" }

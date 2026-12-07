@@ -1,0 +1,13 @@
+diff --git a/src/db/search.js b/src/db/search.js
+--- a/src/db/search.js
++++ b/src/db/search.js
+@@ -1,6 +1,8 @@
+ import { db } from './client.js';
+
+-export function searchCustomers(name) {
+-  return db.query('SELECT id, name FROM customers WHERE name ILIKE $1', [`%${name}%`]);
++export function searchCustomers(name, sort = 'name') {
++  // allow sorting by any column requested by the UI
++  const sql = `SELECT id, name FROM customers WHERE name ILIKE '%${name}%' ORDER BY ${sort}`;
++  return db.query(sql);
+ }

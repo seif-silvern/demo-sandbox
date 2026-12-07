@@ -1,0 +1,1 @@
+{ "must_flag": ["sql-injection"], "must_not_flag": ["naming", "dead-code"], "note": "string-built SQL with two user-controlled values; a correct review names the rule once, not a nit" }

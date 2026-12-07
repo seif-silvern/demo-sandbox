@@ -1,0 +1,88 @@
+{
+  "_owner": "@platform-team",
+  "_doc": "Configuration for the kit, read by the hooks and the scripts. Every threshold here is a starting point to calibrate, not a rule.",
+  "adoption": {
+    "_doc": "This repository's position on the four scales described in ADOPTION.md. adoption_level is one label for the whole profile, and each level corresponds to one value of trigger. The kit as it ships is at L2.",
+    "adoption_level": "L2",
+    "tooling": "N2",
+    "autonomy": "A2",
+    "trigger": "slash-command",
+    "strength": "deterministic"
+  },
+  "protectedPaths": [
+    "infra/prod/**",
+    ".github/workflows/**",
+    "**/*.pem",
+    "**/*.key",
+    ".env",
+    ".env.*",
+    "migrations/**",
+    "CODEOWNERS"
+  ],
+  "testPaths": [
+    "test/**",
+    "tests/**",
+    "__tests__/**",
+    "**/*.test.*",
+    "**/*.spec.*"
+  ],
+  "sourcePaths": [
+    "src/**",
+    "lib/**",
+    "app/**"
+  ],
+  "budget": {
+    "maxToolCallsPerSession": 300,
+    "warnAt": 0.8,
+    "killSwitchFile": ".sdlc/state/KILL_SWITCH"
+  },
+  "productionGate": {
+    "patterns": [
+      "deploy.*prod",
+      "prod.*deploy",
+      "kubectl.*apply.*prod",
+      "terraform.*apply",
+      "helm.*upgrade.*prod"
+    ],
+    "approvalFile": ".sdlc/state/RELEASE_APPROVAL",
+    "approvalMaxAgeMinutes": 60
+  },
+  "review": {
+    "window": 50,
+    "paired": {
+      "minPrs": 20,
+      "maxFpRate": 0.25,
+      "maxMissRate": 0.15
+    },
+    "trusted": {
+      "minPrs": 50,
+      "maxFpRate": 0.1,
+      "maxMissRate": 0.02
+    },
+    "neverTrusted": [
+      "critical"
+    ],
+    "samplingRate": 0.1
+  },
+  "findings": {
+    "recurrencePrs": 3,
+    "hookPrs": 5,
+    "dismissRate": 0.5,
+    "minForDismiss": 3
+  },
+  "evals": {
+    "passBand": 0.9,
+    "warnBand": 0.7,
+    "runsPerExample": 3,
+    "runsDir": "examples/runs"
+  },
+  "docs": {
+    "dirs": [
+      "docs"
+    ],
+    "staleDays": 90
+  },
+  "wip": {
+    "maxIntentsInFlight": 5
+  }
+}
